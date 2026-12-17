@@ -1,0 +1,54 @@
+{
+  "username": "saimsajidkamboh",
+  "name": "M. Saim",
+  "role": "Flutter Mobile Application Developer",
+  "location": "Sheikhupura, Pakistan",
+  "photo": "profile/avatar.jpg",
+  "photoCrop": { "x": 0.157, "y": 0.015, "size": 0.662 },
+  "about": [
+    { "message": "White Label Based Ai Calls Agent Selling Platform", "date": "now" },
+    { "message": "Ai frameworks", "date": "" },
+    { "message": "Won 3rd Position in GIU NextGen Tech Competition in Mobile Application Development 2026", "date": "2026" },
+    { "message": "Started in 2020", "date": "2020" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "Dart", "icon": "dart" },
+    { "name": "HTML", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "PHP", "icon": "php" },
+    { "name": "Shopify", "icon": "shopify" },
+    { "name": "Meta Ads", "icon": "meta" },
+    { "name": "Photoshop", "icon": "photoshop" },
+    { "name": "Illustrator", "icon": "illustrator" },
+    { "name": "Canva", "icon": "canva" },
+    { "name": "After Effects", "icon": "aftereffects" },
+    { "name": "Premiere Pro", "icon": "premierepro" },
+    { "name": "Excel", "icon": "excel" },
+    { "name": "Word", "icon": "word" },
+    { "name": "PowerPoint", "icon": "powerpoint" }
+  ],
+  "projects": [
+    {
+      "name": "Big Cart Grocery App",
+      "description": "Grocery shopping app.",
+      "repo": "",
+      "url": "https://github.com/saimsajidkamboh?tab=repositories",
+      "language": "",
+      "tags": []
+    },
+    {
+      "name": "University Campus Student Management System",
+      "description": "Student management system for a university campus.",
+      "repo": "",
+      "url": "https://github.com/saimsajidkamboh?tab=repositories",
+      "language": "",
+      "tags": []
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/saimsajidkamboh", "text": "github.com/saimsajidkamboh", "icon": "github" },
+    { "label": "Email", "url": "mailto:saimsajidkamboh@gmail.com", "text": "saimsajidkamboh@gmail.com", "icon": "gmail" }
+  ]
+}

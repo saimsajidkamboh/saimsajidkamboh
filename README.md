@@ -1,16 +1,14 @@
-## Hi there 👋
-
-<!--
-**saimsajidkamboh/saimsajidkamboh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img alt="M. Saim, Flutter Mobile Application Developer, Sheikhupura, Pakistan" src="profile/cards/header-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img alt="About me, written as a git log: White Label Based Ai Calls Agent Selling Platform; Ai frameworks; Won 3rd Position in GIU NextGen Tech Competition in Mobile Application Development 2026; Started in 2020" src="profile/cards/about-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img alt="Stack: Python, Dart, HTML, CSS, JavaScript, PHP, Shopify, Meta Ads, Photoshop, Illustrator, Canva, After Effects, Premiere Pro, Excel, Word, PowerPoint" src="profile/cards/stack-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img alt="GitHub stats: commits, pull requests, issues, stars and repositories as towers of blocks" src="profile/cards/stats-light.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img alt="Languages: share of code per language on a 10 by 10 grid" src="profile/cards/languages-light.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img alt="Contribution graph for the last year with the longest streak highlighted, plus total contributions, current streak and longest streak" src="profile/cards/streak-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img alt="Projects" src="profile/cards/projects-light.svg" width="100%"></picture>
+<a href="https://github.com/saimsajidkamboh?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img alt="Project: Big Cart Grocery App. Grocery shopping app." src="profile/cards/project-1-light.svg" width="49%"></picture></a>
+<a href="https://github.com/saimsajidkamboh?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img alt="Project: University Campus Student Management System. Student management system for a university campus." src="profile/cards/project-2-light.svg" width="49%"></picture></a>
+<a href="https://github.com/saimsajidkamboh"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img alt="GitHub: github.com/saimsajidkamboh" src="profile/cards/link-1-light.svg" width="23%"></picture></a>
+<a href="mailto:saimsajidkamboh@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img alt="Email: saimsajidkamboh@gmail.com" src="profile/cards/link-2-light.svg" width="23%"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img alt="git push origin main. Everything up-to-date." src="profile/cards/footer-light.svg" width="100%"></picture>
+</div>
